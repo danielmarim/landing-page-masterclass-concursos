@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800;900&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;font-family:Roboto,sans-serif;background:#1f3ee0;color:#fff;overflow:hidden;display:flex;flex-direction:column}
+.wrap{flex:1;padding:60px 64px 0}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{height:88px}
+.tag{font-size:26px;font-weight:500;color:#dfe5ff}
+.ck{width:150px;height:150px;border-radius:50%;background:#ffd60a;display:grid;place-items:center;margin-top:54px}
+.ck svg{width:84px}
+h1{font-size:124px;font-weight:900;line-height:.96;letter-spacing:-.03em;margin-top:34px}
+h1 em{font-style:normal;color:#ffd60a}
+.sub{font-size:34px;line-height:1.35;color:#eef1ff;margin-top:24px}
+.sheet{background:#fff;color:#0d1440;border-radius:28px;margin-top:42px;padding:32px 40px 12px}
+.q{font-size:32px;font-weight:800;padding-bottom:20px;border-bottom:3px solid #0d1440}
+.o{display:grid;grid-template-columns:64px 1fr;gap:26px;align-items:center;padding:20px 0;border-bottom:2px solid #d6dcf5;font-size:30px;line-height:1.3}
+.o:last-child{border:0}
+.b{width:64px;height:64px;border-radius:50%;background:#1f3ee0;color:#fff;font-size:32px;font-weight:800;display:grid;place-items:center}
+.cta{background:#0d1440;padding:32px 64px;font-size:27px;color:#cdd4f7;display:flex;justify-content:space-between;align-items:center}
+.cta b{color:#ffd60a;font-weight:800}
+</style></head><body>
+<div class="wrap">
+<div class="top"><img src="../logo-negativo.svg" alt=""><span class="tag">Concurso Seduc-SP · Professor PEFM</span></div>
+<div class="ck"><svg viewBox="0 0 84 64"><path d="M8 34 32 56 76 8" fill="none" stroke="#0d1440" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<h1>Pagamento <em>confirmado</em></h1>
+<p class="sub" id="sub"></p>
+<div class="sheet"><p class="q">Seus próximos passos</p><div id="st"></div></div></div>
+<div class="cta"><span>Dúvidas?</span><b>contato@masterclassconcursos.com.br</b></div>
+<script>
+const D={essencial:['Sua vaga está garantida no <b>plano Essencial</b>.','no grupo do plano Essencial','Receba o material e as questões comentadas'],
+aprovacao:['Sua vaga está garantida no <b>plano Aprovação</b>.','no grupo do plano Aprovação','Receba o plano de estudo e os avisos dos simulados'],
+mentoria:['Sua vaga está garantida no <b>plano Mentoria</b>.','no Grupo VIP da Mentoria','Receba o calendário das aulas presenciais']}[location.hash.slice(1)];
+sub.innerHTML=D[0];
+st.innerHTML=['Toque no link desta mensagem e entre '+D[1],'Leia a mensagem de boas-vindas fixada no grupo',D[2]].map((t,i)=>`<div class="o"><div class="b">${i+1}</div><div>${t}</div></div>`).join('');
+</script></body></html>

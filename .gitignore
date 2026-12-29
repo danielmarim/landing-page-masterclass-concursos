@@ -1,0 +1,11 @@
+# Endereços e grupos exclusivos de alunos: nunca publicar (repositório público)
+obrigado/*
+!obrigado/template.html
+worker/grupos.json
+
+# Segredos e saídas de build
+.env*
+.dev.vars
+dist/
+node_modules/
+*.zip

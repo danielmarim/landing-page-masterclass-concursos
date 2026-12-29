@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800;900&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1080px;font-family:Roboto,sans-serif;background:#1f3ee0;color:#fff;overflow:hidden;position:relative}
+.wrap{padding:64px 72px;height:995px;display:flex;flex-direction:column}
+.mid{margin:auto 0}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{height:84px}
+.tag{border-radius:99px;padding:10px 22px;font-size:22px;font-weight:800;background:#ffd60a;color:#0d1440}
+.hi{font-size:34px;font-weight:500;color:#dfe5ff}
+h1{font-size:104px;font-weight:900;line-height:.95;letter-spacing:-.03em;margin-top:10px}
+h1 em{font-style:normal;color:#ffd60a;display:block}
+.sub{font-size:30px;color:#dfe5ff;margin-top:22px;max-width:860px;line-height:1.3}
+.card{margin-top:44px;background:#fff;color:#0d1440;border-radius:26px;padding:28px 34px;box-shadow:0 12px 0 #14289e}
+.card ul{list-style:none;padding:0;display:grid;gap:12px}
+.card li{font-size:28px;padding-left:40px;position:relative;line-height:1.25}
+.card li::before{content:"";position:absolute;left:0;top:5px;width:24px;height:24px;border-radius:50%;background:#1f3ee0;box-shadow:inset 0 0 0 7px #1f3ee0,inset 0 0 0 12px #ffd60a}
+.foot{position:absolute;left:0;right:0;bottom:0;background:#0d1440;padding:26px 72px;display:flex;justify-content:space-between;align-items:center;font-size:24px;color:#aab3e6}
+.foot b{color:#ffd60a;font-size:28px}
+</style></head><body><div class="wrap">
+<div class="top"><img src="../logo-negativo.svg" alt=""><span class="tag" id="tag"></span></div>
+<div class="mid"><p class="hi">Olá! Que bom ter você aqui</p>
+<h1>Seja bem-vindo(a) <em id="title"></em></h1>
+<p class="sub" id="sub"></p>
+<div class="card"><ul id="list"></ul></div></div>
+</div>
+<div class="foot"><span>Concurso Seduc-SP 2027 · Professor PEFM</span><b>masterclassconcursos.com.br</b></div>
+<script>
+const G={
+geral:["SEDUC-SP 2027","à MasterClass!","Grupo de informações do concurso: avisos, planos e abertura das turmas.",["Avisos sobre o concurso e o edital","Informações sobre os planos e matrícula","Inscrições do concurso até 15/02/2027"]],
+essencial:["PLANO ESSENCIAL","ao Essencial!","Foco em Gestão de Sala de Aula: as 10 questões comuns a todos.",["Material de Gestão de Sala de Aula","Questões comentadas no estilo da banca","Avisos importantes do concurso"]],
+aprovacao:["PLANO APROVAÇÃO","ao Aprovação!","Gestão de Sala de Aula + escrita da Prova Discursiva.",["Plano de estudo para Gestão de Sala de Aula","Preparação e correção para a Discursiva","Simulados cronometrados"]],
+mentoria:["MENTORIA VIP","à Mentoria VIP!","Preparação para todas as etapas do concurso.",["Aulas presenciais em Santa Isabel (SP)","Preparação para a Prova Prática em vídeo","Mentorias individuais"]]};
+const g=G[location.hash.slice(1)];
+document.getElementById('tag').textContent=g[0];document.getElementById('title').textContent=g[1];document.getElementById('sub').textContent=g[2];
+document.getElementById('list').innerHTML=g[3].map(x=>'<li>'+x+'</li>').join('');
+</script></body></html>

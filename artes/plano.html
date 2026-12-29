@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800;900&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{--bg:#1f3ee0;--fg:#fff;--soft:#eef1ff;--dot:#ffd60a;--line:rgba(255,255,255,.35);--pb:#ffd60a;--pf:#0d1440;width:1080px;height:1350px;font-family:Roboto,sans-serif;background:var(--bg);color:var(--fg);overflow:hidden;display:flex;flex-direction:column}
+body.essencial{--bg:#eef1fd;--fg:#0d1440;--soft:#3b4373;--dot:#1f3ee0;--line:#b9c3ef;--pb:#1f3ee0;--pf:#fff}
+body.mentoria{--bg:#ffd60a;--fg:#0d1440;--soft:#0d1440;--dot:#1f3ee0;--line:rgba(13,20,64,.3);--pb:#1f3ee0;--pf:#fff}
+.wrap{flex:1;padding:60px 64px 0;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{height:88px}
+.tag{font-size:26px;font-weight:500;color:var(--soft)}
+.pl{font-size:38px;font-weight:700;margin-top:52px}
+h1{font-size:196px;font-weight:900;line-height:1;letter-spacing:-.035em;margin:0 0 0 -6px}
+.sub{font-size:37px;line-height:1.35;color:var(--soft);margin-top:18px}
+ul{list-style:none;padding:0;margin-top:34px;border-top:3px solid var(--fg)}
+li{display:grid;grid-template-columns:34px 1fr;gap:24px;align-items:center;font-size:37px;font-weight:500;line-height:1.25;padding:27px 0;text-wrap:balance;border-bottom:2px solid var(--line)}
+li::before{content:"";width:34px;height:34px;border-radius:50%;background:var(--dot)}
+li:last-child{border:0}
+.price{margin-top:auto;margin-bottom:44px;background:var(--pb);color:var(--pf);border-radius:28px;padding:26px 40px;display:flex;justify-content:space-between;align-items:center}
+.price b{font-size:92px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.price span{text-align:right;font-size:30px;line-height:1.35;font-weight:500}
+.price span strong{font-size:36px;font-weight:800}
+.cta{background:#0d1440;color:#fff;padding:32px 64px;font-size:30px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.cta b{color:#ffd60a;font-weight:900}
+</style></head><body><div class="wrap">
+<div class="top"><img id="lg" alt=""><span class="tag">Concurso Seduc-SP · Professor PEFM</span></div>
+<p class="pl">Plano</p><h1 id="n"></h1><p class="sub" id="s"></p><ul id="l"></ul>
+<div class="price"><b id="p"></b><span id="x"></span></div></div>
+<div class="cta"><span>Matrículas abertas</span><b>masterclassconcursos.com.br</b></div>
+<script>
+const k=location.hash.slice(1);document.body.className=k;
+const D={essencial:['Essencial','Para estudar por conta própria, com o material certo.',['Material de Gestão de Sala de Aula: as 10 questões comuns a todos','Questões comentadas no estilo da banca','Você estuda no seu ritmo, sem aulas'],'199,90','33,32'],
+aprovacao:['Aprovação','Para treinar a escrita e chegar pronto à prova.',['Tudo do Essencial','Plano de estudo para Gestão de Sala de Aula','Preparação e correção da escrita para a Discursiva','Simulados cronometrados'],'397,90','66,32'],
+mentoria:['Mentoria','Para se preparar com os professores ao seu lado.',['Tudo do Aprovação','Aulas presenciais em Santa Isabel (SP)','Preparação para a Prova Prática em vídeo','Mentorias individuais e Grupo VIP no WhatsApp'],'599,90','99,98']}[k];
+lg.src=k==='aprovacao'?'../logo-negativo.svg':'../logo.svg';
+n.textContent=D[0];s.textContent=D[1];l.innerHTML=D[2].map(t=>`<li>${t}</li>`).join('');p.textContent='R$ '+D[3];x.innerHTML='<strong>6x de R$ '+D[4]+'</strong><br>no cartão, ou Pix e boleto';
+</script></body></html>
