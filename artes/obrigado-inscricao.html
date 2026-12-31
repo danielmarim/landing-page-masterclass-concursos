@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;800;900&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;font-family:Roboto,sans-serif;background:#1f3ee0;color:#fff;overflow:hidden;display:flex;flex-direction:column}
+.wrap{flex:1;padding:60px 64px 0;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{height:88px}
+.tag{font-size:26px;font-weight:500;color:#dfe5ff}
+h1{font-size:172px;font-weight:900;line-height:.95;letter-spacing:-.035em;color:#ffd60a;margin:56px 0 0 -6px}
+h2{font-size:76px;font-weight:800;line-height:1.05;letter-spacing:-.025em;margin-top:14px}
+.sub{font-size:40px;line-height:1.35;color:#eef1ff;margin-top:28px}
+.g{flex:1;display:grid;align-content:center;justify-content:space-between;grid-template-columns:repeat(5,96px);row-gap:22px}
+.g i{width:96px;height:96px;border-radius:50%;border:5px solid rgba(255,255,255,.38)}
+.g .x{background:#fff;border-color:#fff}
+.g .y{background:#ffd60a;border-color:#ffd60a}
+.cta{background:#0d1440;padding:34px 64px;font-size:28px;font-weight:700;display:flex;justify-content:space-between}
+.cta b{color:#ffd60a;font-weight:900}
+body.s{height:1920px}
+.s .wrap{padding-top:220px}.s h1{margin-top:90px}.s h2{font-size:84px}.s .sub{font-size:46px}
+.s .g{grid-template-columns:repeat(5,112px);row-gap:28px}.s .g i{width:112px;height:112px}
+.s .cta{padding:38px 64px 230px}
+</style></head><body><div class="wrap">
+<div class="top"><img src="../logo-negativo.svg" alt=""><span class="tag">Concurso Seduc-SP · Professor PEFM</span></div>
+<h1>Obrigado</h1><h2>por sua inscrição!</h2>
+<p class="sub">Em breve começaremos os trabalhos.</p>
+<div class="g" id="g"></div></div>
+<div class="cta"><span>MasterClass Concursos</span><b>masterclassconcursos.com.br</b></div>
+<script>if(location.hash==='#s')document.body.className='s';
+g.innerHTML=[...'x...xxx.xxx.y.xx...x'].map(c=>`<i class="${c==='.'?'':c}"></i>`).join('')</script></body></html>
